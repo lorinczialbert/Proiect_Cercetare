@@ -1,0 +1,17 @@
+{
+  "baseline": "normal_train window 85",
+  "n_samples": 512,
+  "ig_steps": 64,
+  "explainer_seed": 42,
+  "noise_seed": 2026,
+  "noise_repetitions": 3,
+  "snr_db": [
+    30,
+    20,
+    10
+  ],
+  "selection": "Middle window of normal_test, LOCA and SGATR; selected by position, not score.",
+  "aggregation": "IG signed sum over time; SHAP/LIME sensor groups; rank absolute sensor contributions.",
+  "timing": "CPU wall clock after warmup; includes surrogate fitting; construction excluded.",
+  "physical_alignment": "Not measured: an independently justified expected-sensor proxy set is not yet available."
+}
